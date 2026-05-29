@@ -1,0 +1,6 @@
+{
+  "name": "HeleneFit",
+  "description": "An airy, luxury wellness app featuring a soft mermaidcore aesthetic with pearlescent ocean light, iridescent shell tracking, sateen glassmorphism, and custom body-tracking analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
